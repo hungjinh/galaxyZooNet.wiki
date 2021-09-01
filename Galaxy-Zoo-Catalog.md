@@ -1,0 +1,40 @@
+## [Galaxy Zoo Catalogs](https://data.galaxyzoo.org)
+
+ ### &ensp; **Galaxy Zoo 2**
+ &emsp; Two debiased Galaxy Zoo tables are provided, Willett+13 and Hart+16. The Hart+16 method debiases the GZ2 quetion tree more consistently. 
+ 
+&emsp;  **[Hart+16 catalog](https://ui.adsabs.harvard.edu/abs/2016MNRAS.461.3663H/abstract)**
+> - 239,359 galaxies
+> - $m_r$ < 17
+> - Improved debiasing procedure. 
+> - Image dataset available at [Kaggle galaxy zoo 2 images](https://www.kaggle.com/jaimetrickz/galaxy-zoo-2-images). 
+>   - dimension = 424 x 424 x 3
+>   - Image I/O example: [kaggle notebook](https://www.kaggle.com/brsdincer/galaxies-segmentation-autoencoder-process).
+
+<br>
+
+&emsp; **[Kaggle galaxy challenge](https://www.kaggle.com/c/galaxy-zoo-the-galaxy-challenge/data)**
+>  - Galaxy Zoo 2 decision tree 
+>  - 61578 training images & 79975 test images 
+>  - Image dimension (H, W, C) = (424, 424, 3)
+>  - SDSS g, r, i bands
+>  - 37 question classes : class1.1, class1.2, ... class11.1,..., class11.6 (see [Willett+13 Table2](https://academic.oup.com/view-large/18150038))
+>  - Debiasing procedure based on [Willett+13](https://arxiv.org/pdf/1308.3496v2.pdf).
+
+&emsp; Note: Kaggle galaxy challenge is to predict fractions of votes for the **37 classification questions**, not galaxy classes. 
+
+<br>
+
+ ### &ensp; **Galaxy Zoo 1**
+&emsp; **Table2** (GalaxyZoo1_DR_table2.fits) [Lintott+11](https://arxiv.org/pdf/1007.3265.pdf)
+> - 667,944 galaxies
+> - $m_r$ < 17.77 (SDSS main sample)
+> - 6 vote classes :  Elliptical <br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; ClockWise spiral, AntiClockWise spiral, Edge-on spiral <br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Don't know, Merger <br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; (Combined spiral = Edge+CW+ACW)
+> - 2 debiasing classes : Elliptical, Spiral
+> - Debiasing procedure based on [Bamford+09](https://arxiv.org/pdf/0805.2612.pdf).
+
+<br>
+
+#### &ensp; Connection between Zoo1 and Zoo2
+- Zoo2 galaxies are a subset of Zoo1 (248,883 in both catalogs).
+- Compared results of Zoo1 v.s. Zoo2 Task 01 classification: <br> Is the object 1) smooth and round 2) disk features 3) star or artifact ? 
