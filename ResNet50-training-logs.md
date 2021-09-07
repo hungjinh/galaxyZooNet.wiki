@@ -5,36 +5,58 @@
 - Transform normalization : ImageNet optimized v.s. galaxy image optimized
   - ImageNet normalization has better learning efficiency.
 
-|     Model     |   ImageNet  |  galaxy |  0.1 lr | 
-| ------------- | ----------- | ------- | ------- | 
-| **Train Acc** |    85.29%   |  85.45% |  80.62% | 
-| **Valid Acc** |    84.68%   |  84.58% |  80.74% |
-| **Test Acc**  |    84.94%   |  84.82% |  81.40% |
-| BATCH_SIZE    |      64     |    -    |     -   | 
-|     lr        |     5e-5    |    -    |    0.1  |
-|   step_size   |      5      |    -    |     8   | 
-|     gamma     |     0.1     |    -    |     -   | 
-|   best_epoch  |     11      |    31   |    32   | 
-|   stop_epoch  |     21      |    41   |    42   | 
-|    norm_mean  |[0.485, 0.456, 0.406]|[0.094, 0.0815, 0.063]| - |
-|    norm_std   |[0.229, 0.224, 0.225]|[0.1303, 0.11, 0.0913]| - |
-|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run0.log) | [run1](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run1.log) | [run2](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run2.log)
+|     Model     |   ImageNet  |  galaxy | symmetry | 
+| ------------- | ----------- | ------- | -------- | 
+| **Train Acc** |    85.29%   |  85.45% |  85.31%  | 
+| **Valid Acc** |    84.68%   |  84.58% |  84.70%  |
+| **Test Acc**  |    84.94%   |  84.82% |  84.71%  |
+| BATCH_SIZE    |      64     |    -    |     -    | 
+|     lr        |     5e-5    |    -    |     -    |
+|   step_size   |      5      |    -    |     -    | 
+|     gamma     |     0.1     |    -    |     -    | 
+|   best_epoch  |     11      |    31   |    31    | 
+|   stop_epoch  |     21      |    41   |    46    | 
+|    norm_mean  |**[0.485, 0.456, 0.406]**|**[0.094, 0.0815, 0.063]**|**[0.5, 0.5, 0.5]**|
+|    norm_std   |**[0.229, 0.224, 0.225]**|**[0.1303, 0.11, 0.0913]**|**[0.5, 0.5, 0.5]**|
+|  num_classes  |     8       |    -    |    -     |
+|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run0.log) | [run1](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run1.log) | [run4](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run4.log)
 
 ### Learning rate
 
 - Initial learning rate  : 5e-5 v.s. 0.1
 
-|     Model     |   5e-5  |  0.1 lr | 
+|     Model     |   5e-5  |   0.1   | 
 | ------------- | ------- | ------- | 
 | **Train Acc** |  85.45% |  80.62% | 
 | **Valid Acc** |  84.58% |  80.74% |
 | **Test Acc**  |  84.82% |  81.40% |
 | BATCH_SIZE    |    64   |    -    |
-|     lr        |   5e-5  |   0.1   |
-|   step_size   |    5    |     8   | 
+|     lr        | **5e-5**| **0.1** |
+|   step_size   | **5**   | **8**   | 
 |     gamma     |   0.1   |   0.1   | 
 |   best_epoch  |    31   |    32   | 
 |   stop_epoch  |    41   |    42   | 
 |    norm_mean  |[0.094, 0.0815, 0.063]| - |
 |    norm_std   |[0.1303, 0.11, 0.0913]| - |
+|  num_classes  |     8   |    -    |
 |    log file   | [run1](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run1.log) | [run2](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run2.log)
+
+### Number of Morphology Classes
+
+Three different classification labels ([detail](https://github.com/hungjinh/galaxyZooNet/wiki/Galaxy-Zoo-Catalog#class-labels)).
+
+|     Model     |    label_8  |  label_7 | label_3 | 
+| ------------- | ----------- | -------- | --------| 
+| **Train Acc** |    85.29%   |  85.31% |  90.25% | 
+| **Valid Acc** |    84.68%   |  84.96% |  89.89% |
+| **Test Acc**  |    84.94%   |  84.39% |  89.89% |
+| BATCH_SIZE    |      64     |    -    |     -   | 
+|     lr        |     5e-5    |    -    |     -   |
+|   step_size   |      5      |    -    |     -   | 
+|     gamma     |     0.1     |    -    |     -   | 
+|   best_epoch  |     11      |    15   |    13   | 
+|   stop_epoch  |     21      |    25   |    23   | 
+|    norm_mean  |[0.485, 0.456, 0.406]|-|-|
+|    norm_std   |[0.229, 0.224, 0.225]|-|-|
+|  num_classes  |    **8**    |  **7**  |  **3**  |
+|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run0.log) | [run3](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run3.log) | [run5](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run5.log)
