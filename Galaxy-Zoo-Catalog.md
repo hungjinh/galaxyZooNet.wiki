@@ -1,4 +1,4 @@
- ### **[Galaxy Zoo 2](https://data.galaxyzoo.org)**
+ ## **[Galaxy Zoo 2](https://data.galaxyzoo.org)**
  &emsp; Two debiased Galaxy Zoo tables are provided, Willett+13 and Hart+16. The Hart+16 method debiases the GZ2 quetion tree more consistently. 
  
 &emsp;  **[Hart+16 catalog](https://ui.adsabs.harvard.edu/abs/2016MNRAS.461.3663H/abstract)**
@@ -23,7 +23,7 @@
 
 <br>
 
- ### **Galaxy Zoo 1**
+ ## **Galaxy Zoo 1**
 &emsp; **Table2** (GalaxyZoo1_DR_table2.fits) [Lintott+11](https://arxiv.org/pdf/1007.3265.pdf)
 > - 667,944 galaxies
 > - $m_r$ < 17.77 (SDSS main sample)
@@ -33,6 +33,21 @@
 
 <br>
 
-#### Connection between Zoo1 and Zoo2
+### Connection between Zoo1 and Zoo2
 - Zoo2 galaxies are a subset of Zoo1 (248,883 in both catalogs).
 - Compared results of Zoo1 v.s. Zoo2 Task 01 classification: <br> Is the object 1) smooth and round 2) disk features 3) star or artifact ? 
+
+## Class labels
+
+|   label_8  |  0  |  1  |  2  |  3  |  4  |  5  |  6  |  7  |
+| ---------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Morphology** | Round <br> Elliptical | In-between <br> Elliptical | Cigar-shaped <br> Elliptical | Edge-on <br> Spiral | Barred Spiral | Unbarred Sprial | Irregualr | Merger
+
+|   label_7  |  0  |  1  |  2  |  3  |  4  |  5  |  6  |
+| ---------- | --- | --- | --- | --- | --- | --- | --- |
+| **Morphology** | Round <br> Elliptical | In-between <br> Elliptical | Cigar-shaped <br> Elliptical | Edge-on <br> Spiral | Barred Spiral | Unbarred Sprial | Irregualr <br> (includes Merger) |
+
+|     label_3    |      0     |    1   |   2   | 
+| -------------- |----------- | ------ | ----- |
+| **Morphology** | Elliptical | Spiral | Other |
+
