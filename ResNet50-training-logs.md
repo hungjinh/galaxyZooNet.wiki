@@ -45,18 +45,38 @@
 
 Three different classification labels ([detail](https://github.com/hungjinh/galaxyZooNet/wiki/Galaxy-Zoo-Catalog#class-labels)).
 
-|     Model     |    label_8  |  label_7 | label_3 | 
-| ------------- | ----------- | -------- | --------| 
-| **Train Acc** |    85.29%   |  85.31% |  90.25% | 
-| **Valid Acc** |    84.68%   |  84.96% |  89.89% |
-| **Test Acc**  |    84.94%   |  84.39% |  89.89% |
-| BATCH_SIZE    |      64     |    -    |     -   | 
-|     lr        |     5e-5    |    -    |     -   |
-|   step_size   |      5      |    -    |     -   | 
-|     gamma     |     0.1     |    -    |     -   | 
-|   best_epoch  |     11      |    15   |    13   | 
-|   stop_epoch  |     21      |    25   |    23   | 
+|     Model     |    label_8  |  label_7 |  label_3 | 
+| ------------- | ----------- | -------- | -------- | 
+| **Train Acc** |    85.29%   |  85.31%  |  90.25%  | 
+| **Valid Acc** |    84.68%   |  84.96%  |  89.89%  |
+| **Test Acc**  |    84.94%   |  84.39%  |  89.89%  |
+| BATCH_SIZE    |      64     |    -     |     -    | 
+|     lr        |     5e-5    |    -     |     -    |
+|   step_size   |      5      |    -     |     -    | 
+|     gamma     |     0.1     |    -     |     -    | 
+|   best_epoch  |     11      |    15    |    13    | 
+|   stop_epoch  |     21      |    25    |    23    | 
 |    norm_mean  |[0.485, 0.456, 0.406]|-|-|
 |    norm_std   |[0.229, 0.224, 0.225]|-|-|
 |  num_classes  |    **8**    |  **7**  |  **3**  |
 |    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run0.log) | [run3](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run3.log) | [run5](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run5.log)
+
+### Class weights
+
+Reference: [weights in nn.CrossEntropyLoss](https://stackoverflow.com/questions/61414065/pytorch-weight-in-cross-entropy-loss)
+
+|     Model     | equal weights | 1/Ngal weights |   | 
+| ------------- | ------------- | -------------- | -------- | 
+| **Train Acc** |     85.29%    |     82.20%     |  %  | 
+| **Valid Acc** |     84.68%    |     82.25%     |  %  |
+| **Test Acc**  |     84.94%    |     81.93%     |  %  |
+| BATCH_SIZE    |       64      |       -        |     -    | 
+|     lr        |      5e-5     |       -        |     -    |
+|   step_size   |       5       |       -        |     -    | 
+|     gamma     |      0.1      |       -        |     -    | 
+|   best_epoch  |      11       |       20       |        | 
+|   stop_epoch  |      21       |       30       |        | 
+|    norm_mean  |[0.485, 0.456, 0.406]|-|-|
+|    norm_std   |[0.229, 0.224, 0.225]|-|-|
+|  num_classes  |       8       |        8       |    |
+|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run0.log) | [run6](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run6.log) |
