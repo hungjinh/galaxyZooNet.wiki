@@ -5,6 +5,7 @@
 - Transform normalization : ImageNet optimized v.s. galaxy image optimized
   - ImageNet normalization has better learning efficiency.
 
+
 |     Model     |   ImageNet  |  galaxy | symmetry | 
 | ------------- | ----------- | ------- | -------- | 
 | **Train Acc** |    85.29%   |  85.45% |  85.31%  | 
@@ -43,23 +44,25 @@
 
 ### Number of Morphology Classes
 
-Three different classification labels ([detail](https://github.com/hungjinh/galaxyZooNet/wiki/Galaxy-Zoo-Catalog#class-labels)).
+Four different classification labels (check detail in the [catalog wiki](https://github.com/hungjinh/galaxyZooNet/wiki/Galaxy-Zoo-Catalog#class-labels)).
 
-|     Model     |    label_8  |  label_7 |  label_3 | 
-| ------------- | ----------- | -------- | -------- | 
-| **Train Acc** |    85.29%   |  85.31%  |  90.25%  | 
-| **Valid Acc** |    84.68%   |  84.96%  |  89.89%  |
-| **Test Acc**  |    84.94%   |  84.39%  |  89.89%  |
-| BATCH_SIZE    |      64     |    -     |     -    | 
-|     lr        |     5e-5    |    -     |     -    |
-|   step_size   |      5      |    -     |     -    | 
-|     gamma     |     0.1     |    -     |     -    | 
-|   best_epoch  |     11      |    15    |    13    | 
-|   stop_epoch  |     21      |    25    |    23    | 
-|    norm_mean  |[0.485, 0.456, 0.406]|-|-|
-|    norm_std   |[0.229, 0.224, 0.225]|-|-|
-|  num_classes  |    **8**    |  **7**  |  **3**  |
-|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run0.log) | [run3](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run3.log) | [run5](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run5.log)
+|     Model     |    label_8  |  label_7 |  label_3 | label_exIrr | 
+| ------------- | ----------- | -------- | -------- | ----------- |
+| **Train Acc** |    85.29%   |  85.31%  |  90.25%  |    84.29%   | 
+| **Valid Acc** |    84.68%   |  84.96%  |  89.89%  |    84.62%   |
+| **Test Acc**  |    84.94%   |  84.39%  |  89.89%  |    84.54%   |
+|    catalog    |gz2_all_v2.csv |   -    |     -    | gz2_all_exIrr_v2.csv |
+| class weights | [1, ...,1,..., 1] | -  |     -    |  1/Ngal weights |
+| BATCH_SIZE    |      64     |    -     |     -    |        -        |
+|     lr        |     5e-5    |    -     |     -    |        -        |
+|   step_size   |      5      |    -     |     -    |        -        |
+|     gamma     |     0.1     |    -     |     -    |        -        | 
+|   best_epoch  |     11      |    15    |    13    |       14        |
+|   stop_epoch  |     21      |    25    |    23    |       24        |
+|    norm_mean  |[0.485, 0.456, 0.406]|-|-|-|
+|    norm_std   |[0.229, 0.224, 0.225]|-|-|-|
+|  num_classes  |    **8**    |   **7**  |   **3**  |       **7**     |
+|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run0.log) | [run3](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run3.log) | [run5](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run5.log) | [run7](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run7.log) |
 
 ### Class weights
 
