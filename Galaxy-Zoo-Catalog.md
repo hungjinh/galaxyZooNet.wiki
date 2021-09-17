@@ -1,3 +1,4 @@
+ # Galaxy Zoo Project
  ## **[Galaxy Zoo 2](https://data.galaxyzoo.org)**
  &emsp; Two debiased Galaxy Zoo tables are provided, Willett+13 and Hart+16. The Hart+16 method debiases the GZ2 quetion tree more consistently. 
  
@@ -37,17 +38,37 @@
 - Zoo2 galaxies are a subset of Zoo1 (248,883 in both catalogs).
 - Compared results of Zoo1 v.s. Zoo2 Task 01 classification: <br> Is the object 1) smooth and round 2) disk features 3) star or artifact ? 
 
-## Class labels
+------
+# Project Catalog Summary
+
+## gz2_all_v2.csv 
+
+- Total galaxies : 155951 
 
 |   label_8  |  0  |  1  |  2  |  3  |  4  |  5  |  6  |  7  |
 | ---------- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Morphology** | Round <br> Elliptical | In-between <br> Elliptical | Cigar-shaped <br> Elliptical | Edge-on <br> Spiral | Barred Spiral | Unbarred Sprial | Irregualr | Merger
+| **Ngals** | 33898 | 39200 | 7414 | 16349 | 20407 | 30657 | 5925 | 2101 |
 
 |   label_7  |  0  |  1  |  2  |  3  |  4  |  5  |  6  |
 | ---------- | --- | --- | --- | --- | --- | --- | --- |
 | **Morphology** | Round <br> Elliptical | In-between <br> Elliptical | Cigar-shaped <br> Elliptical | Edge-on <br> Spiral | Barred Spiral | Unbarred Sprial | Irregualr <br> (includes Merger) |
+| **Ngals** | 33898 | 39200 | 7414 | 16349 | 20407 | 30657 | 8026 |
+
 
 |     label_3    |      0     |    1   |   2   | 
 | -------------- |----------- | ------ | ----- |
 | **Morphology** | Elliptical | Spiral | Other |
+|    **Ngals**   | 80512 | 67413 | 8026 |
 
+## gz2_all_exIrr_v2.csv 
+
+- gz2_all_v2.csv exclude Irregular galaxies (label_8 != 6). 
+
+- Total galaxies : 150026 
+
+
+|   label_exIrr  |  0  |  1  |  2  |  3  |  4  |  5  |  6  |
+| -------------- | --- | --- | --- | --- | --- | --- | --- |
+| **Morphology** | Round <br> Elliptical | In-between <br> Elliptical | Cigar-shaped <br> Elliptical | Edge-on <br> Spiral | Barred Spiral | Unbarred Sprial | Merger |
+| **Ngals** | 33898 | 39200 | 7414 | 16349 | 20407 | 30657 | 2101 |
