@@ -20,7 +20,7 @@
 |    norm_mean  |**[0.485, 0.456, 0.406]**|**[0.094, 0.0815, 0.063]**|**[0.5, 0.5, 0.5]**|
 |    norm_std   |**[0.229, 0.224, 0.225]**|**[0.1303, 0.11, 0.0913]**|**[0.5, 0.5, 0.5]**|
 |  num_classes  |     8       |    -    |    -     |
-|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run0.log) | [run1](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run1.log) | [run4](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run4.log)
+|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/master/experiment/resnet50/logs/run0.log) | [run1](https://github.com/hungjinh/galaxyZooNet/blob/master/experiment/resnet50/logs/run1.log) | [run4](https://github.com/hungjinh/galaxyZooNet/blob/master/experiment/resnet50/logs/run4.log)
 
 ### Learning rate
 
@@ -40,7 +40,7 @@
 |    norm_mean  |[0.094, 0.0815, 0.063]| - |
 |    norm_std   |[0.1303, 0.11, 0.0913]| - |
 |  num_classes  |     8   |    -    |
-|    log file   | [run1](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run1.log) | [run2](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run2.log)
+|    log file   | [run1](https://github.com/hungjinh/galaxyZooNet/blob/master/experiment/resnet50/logs/run1.log) | [run2](https://github.com/hungjinh/galaxyZooNet/blob/master/experiment/resnet50/logs/run2.log)
 
 ### Number of Morphology Classes
 
@@ -62,7 +62,7 @@ Four different classification labels (check detail in the [catalog wiki](https:/
 |    norm_mean  |[0.485, 0.456, 0.406]|-|-|-|
 |    norm_std   |[0.229, 0.224, 0.225]|-|-|-|
 |  num_classes  |    **8**    |   **7**  |   **3**  |       **7**     |
-|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run0.log) | [run3](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run3.log) | [run5](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run5.log) | [run7](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run7.log) |
+|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/master/experiment/resnet50/logs/run0.log) | [run3](https://github.com/hungjinh/galaxyZooNet/blob/master/experiment/resnet50/logs/run3.log) | [run5](https://github.com/hungjinh/galaxyZooNet/blob/master/experiment/resnet50/logs/run5.log) | [run7](https://github.com/hungjinh/galaxyZooNet/blob/master/experiment/resnet50/logs/run7.log) |
 
 ### Class weights
 
@@ -82,4 +82,4 @@ Reference: [weights in nn.CrossEntropyLoss](https://stackoverflow.com/questions/
 |    norm_mean  |[0.485, 0.456, 0.406]|-|-|
 |    norm_std   |[0.229, 0.224, 0.225]|-|-|
 |  num_classes  |       8       |        8       |    |
-|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run0.log) | [run6](https://github.com/hungjinh/galaxyZooNet/blob/resnet50/experiment/resnet50/logs/run6.log) |
+|    log file   | [run0](https://github.com/hungjinh/galaxyZooNet/blob/master/experiment/resnet50/logs/run0.log) | [run6](https://github.com/hungjinh/galaxyZooNet/blob/master/experiment/resnet50/logs/run6.log) |
