@@ -2,8 +2,15 @@
 
 Paper         |   Author      |  Info. 
 ------------- | ------------- | ------ 
+[An Image is Worth 16x16 Words](https://arxiv.org/abs/2010.11929) |  Dosovitskiy+20 | |
+[Linformer: Self-Attention with Linear Complexity](https://arxiv.org/abs/2006.04768) | Wang+20 | Linformer|
 [Emerging Properties in Self-Supervised Vision Transformers](https://arxiv.org/pdf/2104.14294.pdf) | Caron+21 | |
+[Do Vision Transformers See Like Convolutional Neural Networks?](https://arxiv.org/pdf/2108.08810.pdf) | Raghu+21 | ViT v.s. CNN|
 
+Blog       | Info.
+-----------|-----
+[The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) | Transformer
+[The transformer family](https://lilianweng.github.io/lil-log/2020/04/07/the-transformer-family.html)
 
 <br>
 
