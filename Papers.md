@@ -2,15 +2,19 @@
 
 Paper         |   Author      |  Info. 
 ------------- | ------------- | ------ 
+[Attention is All You Need](https://arxiv.org/abs/1706.03762) | Vaswani+17 | Transformer
 [An Image is Worth 16x16 Words](https://arxiv.org/abs/2010.11929) |  Dosovitskiy+20 | |
 [Linformer: Self-Attention with Linear Complexity](https://arxiv.org/abs/2006.04768) | Wang+20 | Linformer|
 [Emerging Properties in Self-Supervised Vision Transformers](https://arxiv.org/pdf/2104.14294.pdf) | Caron+21 | |
 [Do Vision Transformers See Like Convolutional Neural Networks?](https://arxiv.org/pdf/2108.08810.pdf) | Raghu+21 | ViT v.s. CNN|
+[Training data-efficient image transformers & distillation through attention](https://arxiv.org/abs/2012.12877v2) | Touvron+21 | |
+
 
 Blog       | Info.
 -----------|-----
 [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) | Transformer
 [The transformer family](https://lilianweng.github.io/lil-log/2020/04/07/the-transformer-family.html)
+[How Facebook uses super-efficient AI models to detect hate speech](https://ai.facebook.com/blog/how-facebook-uses-super-efficient-ai-models-to-detect-hate-speech/) | Transformer v.s. Linformer| 
 
 <br>
 
